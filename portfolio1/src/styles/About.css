@@ -1,0 +1,30 @@
+.glassCard{
+    border:1px rgb(198, 237, 243) solid;
+    background-color: transparent;
+    border-radius: 10%;
+    padding:4px;
+    text-align: center;
+    
+}
+.reveal{
+    opacity: 0;
+  }
+  
+  .reveal.active {
+  
+    animation: fadeUp 0.8s forwards;
+  }
+  
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  body{
+    
+  }

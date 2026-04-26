@@ -1,0 +1,22 @@
+
+  .fade {
+    opacity: 0;
+  }
+  
+  .fade.active {
+  
+    animation: fadeUp 0.8s forwards;
+  }
+  
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  
